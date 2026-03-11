@@ -1,0 +1,8 @@
+tipo,codigo,nome,centro_custo,especialidade,valor
+ativo,M-001,Torno CNC,CC-Usinagem,,
+ativo,M-002,Fresa Universal,CC-Usinagem,,
+ativo,M-003,Injetora Plastico,CC-Injecao,,
+tecnico,T-001,Jose Manutentor,,Mecanico,45.50
+tecnico,T-002,Maria Eletricista,,Eletricista,50.00
+material,P-1001,Rolamento 6204ZZ,,,15.00
+material,P-1002,Oleo Lubrificante 1L,,,40.00
